@@ -1,0 +1,206 @@
+ad<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sourabh Desai — Biodata</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        .print-btn {
+            background: #0a58ca;
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .print-btn:hover {
+            background: #084aab;
+        }
+
+        /* Hide print button when printing */
+        @media print {
+
+            .print-btn,
+            .home {
+                display: none;
+            }
+        }
+
+        :root {
+            --ink: #111;
+            --muted: #555;
+            --rule: #e6e6e6;
+            --accent: #0a58ca;
+            /* accessible blue */
+            --bg: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--ink);
+            font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            line-height: 1.55;
+        }
+
+        .page {
+            max-width: 860px;
+            margin: 24px auto 48px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header */
+        .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .top div {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: .2px;
+        }
+
+        .home {
+            text-decoration: none;
+            color: var(--accent);
+            font-weight: 600;
+            border: 1px solid var(--rule);
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+
+        .home:hover {
+            background: #f6f8ff;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--rule);
+            margin: 16px 0;
+        }
+
+        /* Sections */
+        section {
+            margin: 24px 0;
+            padding: 16px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+
+        h2 {
+            margin: 0 0 12px 0;
+            font-size: 18px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .4px;
+            color: var(--accent);
+        }
+
+        ul {
+            margin: 8px 0 0 20px;
+        }
+
+        li {
+            margin: 8px 0;
+            padding-left: 8px;
+        }
+
+        p {
+            margin: 8px 0;
+        }
+
+        .note {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Small screens */
+        @media (max-width: 480px) {
+            .home {
+                padding: 8px 10px;
+            }
+        }
+
+        /* Print */
+        @media print {
+            .home {
+                display: none;
+            }
+
+            .page {
+                margin: 0;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header class="top">
+            <h1>Biodata</h1>
+            <div>
+                <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+                <a class="home" href="portfolio.html" aria-label="Back to portfolio">Home</a>
+            </div>
+        </header>
+
+        <hr />
+
+        <main>
+            <section aria-labelledby="personal">
+                <h2 id="personal">Personal Details</h2>
+                <ul>
+                    <li><strong>Name:</strong> Sourabh Desai</li>
+                    <li><strong>Date of Birth:</strong> 01-Aug-2005</li>
+                    <li><strong>Location:</strong> Badami, India</li>
+                    <li><strong>Nationality:</strong> Indian</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="education">
+                <h2 id="education">Educational Background</h2>
+                <ul>
+                    <li>B.E. in Computer Science & Engineering — Smt. Kamala & Shri Venkappa M. Agadi College of
+                        Engineering and Technology, Laxmeshwar (VTU), 3rd Year, 5th Sem</li>
+                    <li>PUC — Tungal PU Science College, Bagalkot</li>
+                    <li>High School — RMSA Adarsh Vidyalaya, Badami</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="skills">
+                <h2 id="skills">Skills & Interests</h2>
+                <p><strong>Skills:</strong> C, Python, Java, HTML, CSS, JavaScript, MySQL, MongoDB</p>
+                <p><strong>Hobbies:</strong> Art, Gaming, Mind Games, Cricket, Badminton, Table Tennis</p>
+            </section>
+
+            <p class="note">Tip: if the Home button doesn’t open your portfolio, ensure both files are in the same
+                folder and your portfolio file is named <code>index.html</code>.</p>
+        </main>
+    </div>
+</body>
+
+</html>
