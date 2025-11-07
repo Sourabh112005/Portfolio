@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sourabh Desai | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        :root {
+            --bg: #111;
+            --panel: #141414;
+            --ink: #fff;
+            --muted: #c9c9c9;
+            --rule: #222;
+        }
+
+        body {
+            font-family: Poppins, system-ui, Arial;
+            background: var(--bg);
+            color: var(--ink)
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            background: #1a1a1a;
+            border-bottom: 1px solid var(--rule)
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px
+        }
+
+        .logo {
+            font-weight: 700
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 28px
+        }
+
+        nav a {
+            color: #d0d0d0;
+            font-size: 14px
+        }
+
+        nav a:hover {
+            color: #fff
+        }
+
+        /* Hero */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 100vh;
+            padding-top: 84px
+        }
+
+        .hero-img {
+            height: 100%;
+            min-height: 420px
+        }
+
+        .hero-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%)
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 60px;
+            background: linear-gradient(135deg, var(--panel) 0%, rgba(20,20,20,0.8) 100%);
+        }
+
+        .hero-content h1 {
+            font-size: 56px;
+            line-height: 1.1
+        }
+
+        .hero-content p {
+            margin-top: 14px;
+            color: var(--muted);
+            max-width: 520px
+        }
+
+        .buttons {
+            display: flex;
+            gap: 14px;
+            margin-top: 20px
+        }
+
+        .btn {
+            border: 1px solid var(--rule);
+            padding: 12px 20px;
+            font-weight: 700
+        }
+
+        .btn:hover {
+            background: #fff;
+            color: #000
+        }
+
+        /* Sections */
+        section {
+            padding: 60px;
+            border-top: 1px solid var(--rule);
+            background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.1) 100%);
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-bottom: 18px
+        }
+
+        #projects {
+            background: #111
+        }
+
+        #about {
+            background: #141414
+        }
+
+        #contact {
+            background: #111
+        }
+
+        .lead {
+            color: var(--muted);
+            max-width: 800px;
+            line-height: 1.6
+        }
+
+        ul.lead {
+            padding-left: 18px
+        }
+
+        /* Footer */
+        footer {
+            padding: 18px 24px;
+            color: #aaa;
+            text-align: center;
+            border-top: 1px solid var(--rule)
+        }
+
+        /* Responsive */
+        @media (max-width:900px) {
+            .hero {
+                grid-template-columns: 1fr
+            }
+
+            .hero-content {
+                padding: 32px
+            }
+
+            section {
+                padding: 40px 24px
+            }
+
+            nav ul {
+                gap: 16px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">SD</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-img">
+                <!-- Replace with Sourabh's real photo file (e.g., sourabh.jpg) -->
+                <img src="SD.jpg" alt="Sourabh profile" />
+            </div>
+            <div class="hero-content">
+                <h1>SOURABH DESAI</h1>
+                <p>Welcome. I’m Sourabh Desai, a CSE student who enjoys building useful things and improving daily
+                    experiences.</p>
+                <div class="buttons">
+                    <a class="btn" href="biodata.html">Biodata</a>
+                    <a class="btn" href="resume.html">Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <ul class="lead">
+                <li><strong>Real Time Bus Tracking (MyBus)</strong> — currently working on real time tracking and a
+                    commuter-focused transport solution that helps students, teachers and daily passengers with
+                    location, routes and better planning.</li>
+                <li><strong>Web Development mini projects</strong> — portfolio, resume, biodata, registration form,
+                    calculator form and other small UIs.</li>
+                <li><strong>AI Translator</strong> — regional translation tool aimed at improving local language
+                    communication.</li>
+            </ul>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>About</h2>
+            <p class="lead">I am a CSE student with a humble, curious mindset. I like exploring “mystery” ideas and
+                often experiment with ECE-style builds using different development boards. I also enjoy games like
+                cricket, badminton and chess.</p>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p class="lead">Mail: <a href="mailto:desaisourabh312@gmail.com">desaisourabh312@gmail.com</a><br>Mobile:
+                +91 9449732759</p>
+        </section>
+    </main>
+
+    <footer>© <span id="y"></span> Sourabh Desai</footer>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

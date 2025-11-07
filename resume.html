@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sourabh Desai — Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        .print-btn {
+            background: #0a58ca;
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .print-btn:hover {
+            background: #084aab;
+        }
+
+        /* Hide print button when printing */
+        @media print {
+
+            .print-btn,
+            .home {
+                display: none;
+            }
+        }
+
+        :root {
+            --ink: #111111;
+            --muted: #444444;
+            --rule: #dddddd;
+            --link: #0a58ca;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--ink);
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6
+        }
+
+        .page {
+            max-width: 860px;
+            margin: 24px auto 48px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid var(--link);
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 0 0 4px 0;
+            font-size: 28px;
+            font-weight: 700
+        }
+
+        .subtitle {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        .contact {
+            margin-top: 6px;
+            font-size: 14px
+        }
+
+        .contact a {
+            color: var(--link);
+            text-decoration: none
+        }
+
+        .home {
+            color: var(--link);
+            text-decoration: none;
+            font-weight: 600
+            
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--rule);
+            margin: 16px 0
+        }
+
+        h2 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--link);
+            border-bottom: 2px solid var(--link);
+            padding-bottom: 4px;
+            font-weight: 600;
+        }
+
+        section {
+            margin: 24px 0;
+            padding: 16px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 8px;
+            border-left: 4px solid var(--link);
+        }
+
+        ul {
+            margin: 8px 0 0 20px;
+        }
+
+        li {
+            margin: 6px 0;
+            line-height: 1.6;
+        }
+
+        @media print {
+            .home {
+                display: none;
+            }
+
+            .page {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                background: white;
+            }
+
+            .profile-img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header>
+            <div class="top-buttons">
+                <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+                <a class="home" href="index.html" aria-label="Back to portfolio">Home</a>
+            </div>
+            <div class="profile">
+                <img class="profile-img" src="SD.jpg" alt="Sourabh Desai">
+                <div>
+                    <h1>Sourabh Desai</h1>
+                    <p class="subtitle">Computer Science and Engineering Student</p>
+                    <p class="contact">
+                        Laxmeshwar, India · <a href="mailto:desaisourabh312@gmail.com">desaisourabh312@gmail.com</a>
+                    </p>
+
+                </div>
+            </div>
+
+        </header>
+
+        <hr>
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>Third year CSE student with solid foundations in programming and data structures. Looking for an
+                internship to apply coursework on real projects and contribute to a team while learning fast.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Programming: C, Python, Java, JavaScript</li>
+                <li>Web: HTML, CSS</li>
+                <li>Databases: MySQL, MongoDB</li>
+                <li>Core CS: Data structures and algorithms, problem solving</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li>B.E. in Computer Science and Engineering — Smt. Kamala and Shri Venkappa M. Agadi College of
+                    Engineering and Technology, Laxmeshwar (VTU). Third year, 5th semester.</li>
+                <li>PUC — Tungal PU Science College, Bagalkot.</li>
+                <li>SSLC — RMSA Adarsh Vidyalaya, Badami.</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects and Activities</h2>
+            <ul>
+                <li>Workshop: Web development fundamentals with HTML, CSS, JavaScript and databases.</li>
+                <li>Currently working on MyBus project (Real Time Bus Tracking System) resolves the real time problem faced by daily commuters.</li>
+            </ul>
+        </section>
+
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <p>Art, gaming, mind games, cricket, badminton, table tennis.</p>
+        </section>
+    </div>
+</body>
+
+</html>
